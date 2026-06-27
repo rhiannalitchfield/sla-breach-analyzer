@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated analyzer artifacts
+*_sla_report.html
+*_sla.json
+*_sla.csv
+sample_tickets.csv
